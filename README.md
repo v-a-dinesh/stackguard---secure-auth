@@ -9,7 +9,7 @@ A premium, modern authentication application with a luxurious UI, built with Nex
 
 ## 🌟 Live Demo
 
-🔗 **[View Live Demo](https://your-deployment-url.vercel.app)**
+🔗 **[View Live Demo](https://stackguard-secure-auth.vercel.app/)**
 
 ## ✨ Key Features
 
@@ -261,9 +261,7 @@ This is a demonstration project using localStorage for authentication. For produ
 
 MIT License - feel free to use this project for learning and development.
 
-## 👤 Author
 
-**StackGuard Frontend Assessment**
 
 ## 🙏 Acknowledgments
 
