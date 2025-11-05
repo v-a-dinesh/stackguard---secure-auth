@@ -165,7 +165,7 @@ export default function DashboardPage() {
                     Welcome to StackGuard!
                   </h3>
                   <p className="text-gray-700 mb-4">
-                    You've successfully completed the authentication flow:
+                    You&apos;ve successfully completed the authentication flow:
                   </p>
                   <ul className="space-y-2 text-sm text-gray-600">
                     <li className="flex items-center gap-2">

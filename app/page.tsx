@@ -261,7 +261,7 @@ export default function AuthPage() {
           <div className="text-xs text-center text-gray-600 leading-relaxed">
             {isSignIn ? (
               <>
-                Don't have an account?{" "}
+                Don&apos;t have an account?{" "}
                 <button
                   type="button"
                   onClick={toggleMode}
